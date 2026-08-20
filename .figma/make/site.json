@@ -1,0 +1,10 @@
+{
+  "description": "Showcase digital marketing services for local businesses to boost online presence, generate leads, and manage social media content effectively.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
